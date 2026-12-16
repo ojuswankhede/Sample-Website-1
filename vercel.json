@@ -6,7 +6,7 @@
   "rewrites": [
     {
       "source": "/((?!_vercel/|robots\\.txt|sitemap\\.xml).*)",
-      "destination": "/index.html"
+      "destination": "/"
     }
   ],
   "headers": [
